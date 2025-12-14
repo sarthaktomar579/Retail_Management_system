@@ -9,10 +9,6 @@ pnpm-debug.log*
 # ===============================
 # ENV FILES (IMPORTANT)
 # ===============================
-.env
-.env.local
-.env.development
-.env.production
 
 # ===============================
 # BUILD OUTPUTS
@@ -46,7 +42,6 @@ Thumbs.db
 # ===============================
 # IDE / EDITOR
 # ===============================
-.vscode/
 .idea/
 *.swp
 
@@ -71,3 +66,4 @@ frontend/dist/
 # ===============================
 .cache/
 coverage/
+config.bat
